@@ -1,0 +1,247 @@
+{
+  "total_responses": 60,
+  "survey_status": "closed",
+  "closed_at": "2026-12-10T23:59:00",
+  "analysis_mode": "Local Rule-Based Analyzer (Offline / No API Required)",
+  "stripped_columns": [
+    "student_name",
+    "email",
+    "roll_number",
+    "phone_number",
+    "ip_address",
+    "submitted_at"
+  ],
+  "total_pii_redactions": 10,
+  "redaction_breakdown": {
+    "email": 1,
+    "phone": 1,
+    "ip_address": 1,
+    "student_id": 2,
+    "name": 5
+  },
+  "theme_summaries": [
+    {
+      "theme": "Teaching Quality",
+      "count": 11,
+      "percentage": 18.3,
+      "sentiment_breakdown": {
+        "Positive": 8,
+        "Negative": 2,
+        "Mixed": 0,
+        "Neutral": 1
+      },
+      "positive_observations": [
+        "I am [REDACTED_NAME] ([REDACTED_ID]). The faculty explained neural networks with great clarity and used interactive classroom demos.",
+        "Lectures were engaging and the instructor was very approachable during doubt-clearing hours."
+      ],
+      "negative_observations": [
+        "Prof. [REDACTED_NAME] rushed through the last three modules just by reading slides without checking if students understood.",
+        "Some instructors simply dictate notes from slides, which makes afternoon lectures monotonous and boring."
+      ],
+      "common_concerns": [
+        "rushed pace or fast lecture delivery",
+        "limited interactive doubt-clearing sessions",
+        "over-reliance on reading slides"
+      ],
+      "summary_text": "Teaching Quality accounted for 11 of 60 responses (18.3%). Sentiment distribution: 8 Positive, 2 Negative, 0 Mixed, and 1 Neutral. Recurring areas noted include: rushed pace or fast lecture delivery; limited interactive doubt-clearing sessions; over-reliance on reading slides.",
+      "representative_excerpts": [
+        "[RESP-001] I am [REDACTED_NAME] ([REDACTED_ID]). The faculty explained neural networks with great clarity and used interactive classroom demos.",
+        "[RESP-002] Lectures were engaging and the instructor was very approachable during doubt-clearing hours.",
+        "[RESP-003] Prof. [REDACTED_NAME] rushed through the last three modules just by reading slides without checking if students understood."
+      ]
+    },
+    {
+      "theme": "Curriculum and Syllabus",
+      "count": 11,
+      "percentage": 18.3,
+      "sentiment_breakdown": {
+        "Positive": 7,
+        "Negative": 1,
+        "Mixed": 2,
+        "Neutral": 1
+      },
+      "positive_observations": [
+        "The Prompt Engineering syllabus is modern and industry-aligned with useful case studies.",
+        "Course content is good, but there is heavy overlap between Semester I theory and this syllabus."
+      ],
+      "negative_observations": [
+        "The curriculum still includes outdated topics from legacy systems instead of current cloud and AI workflows.",
+        "Too much theory in the curriculum and insufficient practical implementation hours."
+      ],
+      "common_concerns": [
+        "outdated topics needing industry alignment",
+        "insufficient hands-on / practical lab integration",
+        "heavy overlap between foundational modules"
+      ],
+      "summary_text": "Curriculum and Syllabus accounted for 11 of 60 responses (18.3%). Sentiment distribution: 7 Positive, 1 Negative, 2 Mixed, and 1 Neutral. Recurring areas noted include: outdated topics needing industry alignment; insufficient hands-on / practical lab integration; heavy overlap between foundational modules.",
+      "representative_excerpts": [
+        "[RESP-013] The Prompt Engineering syllabus is modern and industry-aligned with useful case studies.",
+        "[RESP-014] The curriculum still includes outdated topics from legacy systems instead of current cloud and AI workflows.",
+        "[RESP-015] Course content is good, but there is heavy overlap between Semester I theory and this syllabus."
+      ]
+    },
+    {
+      "theme": "Infrastructure and Facilities",
+      "count": 10,
+      "percentage": 16.7,
+      "sentiment_breakdown": {
+        "Positive": 3,
+        "Negative": 5,
+        "Mixed": 0,
+        "Neutral": 2
+      },
+      "positive_observations": [
+        "The new AI computer lab workstations are clean, fast, and well-maintained.",
+        "Library quiet study zones and digital journal access are great for exam preparation."
+      ],
+      "negative_observations": [
+        "Campus Wi-Fi disconnects frequently in Block B, making online lab submissions very frustrating.",
+        "Several lab computers have outdated hardware and missing software licenses, causing delays during lab hours."
+      ],
+      "common_concerns": [
+        "unstable campus Wi-Fi and network connectivity",
+        "outdated lab hardware or software shortages",
+        "classroom maintenance, AC, or seating capacity"
+      ],
+      "summary_text": "Infrastructure and Facilities accounted for 10 of 60 responses (16.7%). Sentiment distribution: 3 Positive, 5 Negative, 0 Mixed, and 2 Neutral. Recurring areas noted include: unstable campus Wi-Fi and network connectivity; outdated lab hardware or software shortages; classroom maintenance, AC, or seating capacity.",
+      "representative_excerpts": [
+        "[RESP-023] Campus Wi-Fi disconnects frequently in Block B, making online lab submissions very frustrating.",
+        "[RESP-024] The new AI computer lab workstations are clean, fast, and well-maintained.",
+        "[RESP-025] Several lab computers have outdated hardware and missing software licenses, causing delays during lab hours."
+      ]
+    },
+    {
+      "theme": "Examination and Evaluation",
+      "count": 9,
+      "percentage": 15.0,
+      "sentiment_breakdown": {
+        "Positive": 4,
+        "Negative": 4,
+        "Mixed": 0,
+        "Neutral": 1
+      },
+      "positive_observations": [
+        "The grading rubric for lab assignments was fair and transparent.",
+        "Quiz schedule was smooth and online marks portal worked well without glitches."
+      ],
+      "negative_observations": [
+        "Internal assessment marks were delayed by almost four weeks, leaving no time to review before end-sem exams.",
+        "End-sem question paper included topics that were barely covered, which felt unfair during evaluation."
+      ],
+      "common_concerns": [
+        "delayed release of internal marks and feedback",
+        "unclear grading rubrics and evaluation criteria",
+        "mismatch between syllabus depth and exam questions"
+      ],
+      "summary_text": "Examination and Evaluation accounted for 9 of 60 responses (15.0%). Sentiment distribution: 4 Positive, 4 Negative, 0 Mixed, and 1 Neutral. Recurring areas noted include: delayed release of internal marks and feedback; unclear grading rubrics and evaluation criteria; mismatch between syllabus depth and exam questions.",
+      "representative_excerpts": [
+        "[RESP-033] Internal assessment marks were delayed by almost four weeks, leaving no time to review before end-sem exams.",
+        "[RESP-034] The grading rubric for lab assignments was fair and transparent.",
+        "[RESP-035] End-sem question paper included topics that were barely covered, which felt unfair during evaluation."
+      ]
+    },
+    {
+      "theme": "Placement and Career Support",
+      "count": 8,
+      "percentage": 13.3,
+      "sentiment_breakdown": {
+        "Positive": 2,
+        "Negative": 1,
+        "Mixed": 0,
+        "Neutral": 5
+      },
+      "positive_observations": [
+        "Placement cell conducted useful resume review workshops and mock interview sessions.",
+        "Alumni mock interview panels were very practical and gave clear feedback on DSA preparation."
+      ],
+      "negative_observations": [
+        "Career guidance for higher studies and research internships is currently weak and needs dedicated mentoring."
+      ],
+      "common_concerns": [
+        "need for earlier mock interviews and DSA/aptitude prep",
+        "limited core-engineering and domain-specific recruiters",
+        "more structured internship assistance for 2nd/3rd year"
+      ],
+      "summary_text": "Placement and Career Support accounted for 8 of 60 responses (13.3%). Sentiment distribution: 2 Positive, 1 Negative, 0 Mixed, and 5 Neutral. Recurring areas noted include: need for earlier mock interviews and DSA/aptitude prep; limited core-engineering and domain-specific recruiters; more structured internship assistance for 2nd/3rd year.",
+      "representative_excerpts": [
+        "[RESP-042] Placement cell conducted useful resume review workshops and mock interview sessions.",
+        "[RESP-043] We need more core software and AI companies for internships, not only sales or support roles.",
+        "[RESP-044] Aptitude and coding round preparation should start earlier in the second year rather than final year."
+      ]
+    },
+    {
+      "theme": "Student Support Services",
+      "count": 4,
+      "percentage": 6.7,
+      "sentiment_breakdown": {
+        "Positive": 0,
+        "Negative": 2,
+        "Mixed": 0,
+        "Neutral": 2
+      },
+      "positive_observations": [],
+      "negative_observations": [
+        "Administrative turnaround for bonafide certificates and fee receipts is very slow and requires repeated visits."
+      ],
+      "common_concerns": [
+        "slow administrative turnaround for documents and scholarships",
+        "need for accessible counseling and grievance redressal",
+        "campus transport scheduling and hostel/welfare support"
+      ],
+      "summary_text": "Student Support Services accounted for 4 of 60 responses (6.7%). Sentiment distribution: 0 Positive, 2 Negative, 0 Mixed, and 2 Neutral. Recurring areas noted include: slow administrative turnaround for documents and scholarships; need for accessible counseling and grievance redressal; campus transport scheduling and hostel/welfare support.",
+      "representative_excerpts": [
+        "[RESP-050] The student helpdesk staff were polite and helped resolve my scholarship paperwork smoothly.",
+        "[RESP-051] Administrative turnaround for bonafide certificates and fee receipts is very slow and requires repeated visits."
+      ]
+    },
+    {
+      "theme": "Other Suggestions",
+      "count": 7,
+      "percentage": 11.7,
+      "sentiment_breakdown": {
+        "Positive": 1,
+        "Negative": 1,
+        "Mixed": 0,
+        "Neutral": 5
+      },
+      "positive_observations": [
+        "Overall a good semester. Regards, [REDACTED_NAME] (ID [REDACTED_ID], IP [REDACTED_IP])."
+      ],
+      "negative_observations": [
+        "Please ask instructors to slow down during derivations and avoid skipping intermediate steps."
+      ],
+      "common_concerns": [
+        "requests for more hackathons, clubs, and peer workshops",
+        "general scheduling and academic calendar improvements"
+      ],
+      "summary_text": "Other Suggestions accounted for 7 of 60 responses (11.7%). Sentiment distribution: 1 Positive, 1 Negative, 0 Mixed, and 5 Neutral. Recurring areas noted include: requests for more hackathons, clubs, and peer workshops; general scheduling and academic calendar improvements.",
+      "representative_excerpts": [
+        "[RESP-012] Please ask instructors to slow down during derivations and avoid skipping intermediate steps.",
+        "[RESP-028] Projectors in two classrooms are dim and hard to read from the back rows.",
+        "[RESP-056] Please organize an inter-college AI hackathon and more peer coding clubs on weekends."
+      ]
+    }
+  ],
+  "safety_flag_count": 3,
+  "limitations": [
+    "Qualitative feedback reflects self-selected respondents and may not represent the entire student cohort.",
+    "Automated keyword/AI theme assignment maps each comment to one primary theme, whereas some responses span multiple topics.",
+    "Short or neutral comments (e.g., single-sentence remarks) carry limited context and should not be over-interpreted.",
+    "Sentiment labels are indicative patterns rather than precise psychometric measurements.",
+    "Urgent safety flags are separated for authorized institutional review and excluded from public faculty summaries."
+  ],
+  "review_record": {
+    "approved": true,
+    "reviewer_name": "Dr. A. Kulkarni (IQAC Coordinator)",
+    "reviewer_role": "IQAC / Academic Coordinator",
+    "reviewed_at": "2026-12-11 06:01 UTC",
+    "checklist_verified": {
+      "pii_removed": true,
+      "counts_verified": true,
+      "individual_separated": true,
+      "safety_routed": true,
+      "limitations_included": true
+    },
+    "notes": ""
+  }
+}

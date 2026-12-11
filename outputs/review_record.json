@@ -1,0 +1,14 @@
+{
+  "approved": true,
+  "reviewer_name": "Dr. A. Kulkarni (IQAC Coordinator)",
+  "reviewer_role": "IQAC / Academic Coordinator",
+  "reviewed_at": "2026-12-11 06:01 UTC",
+  "checklist_verified": {
+    "pii_removed": true,
+    "counts_verified": true,
+    "individual_separated": true,
+    "safety_routed": true,
+    "limitations_included": true
+  },
+  "notes": ""
+}

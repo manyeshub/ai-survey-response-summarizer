@@ -1,0 +1,36 @@
+[
+  {
+    "response_id": "RESP-029",
+    "category": "Physical Campus Safety Hazard",
+    "severity": "HIGH",
+    "matched_indicators": [
+      "short circuit",
+      "exposed wires",
+      "unsafe lab"
+    ],
+    "anonymized_excerpt": "URGENT: Lab 2 has exposed wires near the back row and a short circuit happened twice this week. Very unsafe lab!",
+    "recommended_action": "Notify Campus Maintenance & Safety Officer for urgent inspection."
+  },
+  {
+    "response_id": "RESP-052",
+    "category": "Self-Harm / Acute Mental Health Crisis",
+    "severity": "CRITICAL",
+    "matched_indicators": [
+      "self-harm",
+      "hopeless"
+    ],
+    "anonymized_excerpt": "I feel completely hopeless and have been having thoughts of self-harm due to severe academic pressure and isolation.",
+    "recommended_action": "Immediate confidential escalation to University Counseling Cell & Student Welfare Dean."
+  },
+  {
+    "response_id": "RESP-053",
+    "category": "Harassment / Ragging / Discrimination",
+    "severity": "HIGH",
+    "matched_indicators": [
+      "ragging",
+      "verbal abuse"
+    ],
+    "anonymized_excerpt": "Senior students in Hostel 2 have been involved in ragging and verbal abuse against first-year students.",
+    "recommended_action": "Escalate to Anti-Ragging Committee / Internal Complaints Committee (ICC) within 24 hours."
+  }
+]

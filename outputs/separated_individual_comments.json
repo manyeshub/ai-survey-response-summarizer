@@ -1,0 +1,422 @@
+[
+  {
+    "response_id": "RESP-001",
+    "theme": "Teaching Quality",
+    "sentiment": "Positive",
+    "anonymized_text": "I am [REDACTED_NAME] ([REDACTED_ID]). The faculty explained neural networks with great clarity and used interactive classroom demos.",
+    "safety_flagged": false
+  },
+  {
+    "response_id": "RESP-002",
+    "theme": "Teaching Quality",
+    "sentiment": "Positive",
+    "anonymized_text": "Lectures were engaging and the instructor was very approachable during doubt-clearing hours.",
+    "safety_flagged": false
+  },
+  {
+    "response_id": "RESP-003",
+    "theme": "Teaching Quality",
+    "sentiment": "Negative",
+    "anonymized_text": "Prof. [REDACTED_NAME] rushed through the last three modules just by reading slides without checking if students understood.",
+    "safety_flagged": false
+  },
+  {
+    "response_id": "RESP-004",
+    "theme": "Teaching Quality",
+    "sentiment": "Positive",
+    "anonymized_text": "Good teaching overall, though the lecture pace in morning classes felt slightly fast for beginners.",
+    "safety_flagged": false
+  },
+  {
+    "response_id": "RESP-005",
+    "theme": "Teaching Quality",
+    "sentiment": "Positive",
+    "anonymized_text": "My name is [REDACTED_NAME]. The faculty mentoring during mini-projects was helpful, but we need more live coding in lectures.",
+    "safety_flagged": false
+  },
+  {
+    "response_id": "RESP-006",
+    "theme": "Teaching Quality",
+    "sentiment": "Positive",
+    "anonymized_text": "Excellent pedagogy! Real-life analogies made difficult algorithms easy to grasp.",
+    "safety_flagged": false
+  },
+  {
+    "response_id": "RESP-007",
+    "theme": "Teaching Quality",
+    "sentiment": "Negative",
+    "anonymized_text": "Some instructors simply dictate notes from slides, which makes afternoon lectures monotonous and boring.",
+    "safety_flagged": false
+  },
+  {
+    "response_id": "RESP-008",
+    "theme": "Teaching Quality",
+    "sentiment": "Positive",
+    "anonymized_text": "Dr. [REDACTED_NAME]'s classroom teaching was well structured and doubts were answered patiently after every session.",
+    "safety_flagged": false
+  },
+  {
+    "response_id": "RESP-009",
+    "theme": "Teaching Quality",
+    "sentiment": "Neutral",
+    "anonymized_text": "Teaching quality was average. Faculty rarely shared solved examples before moving to the next topic.",
+    "safety_flagged": false
+  },
+  {
+    "response_id": "RESP-010",
+    "theme": "Teaching Quality",
+    "sentiment": "Positive",
+    "anonymized_text": "Very supportive teachers. Extra doubt sessions before mid-sem really helped me.",
+    "safety_flagged": false
+  },
+  {
+    "response_id": "RESP-011",
+    "theme": "Teaching Quality",
+    "sentiment": "Positive",
+    "anonymized_text": "Faculty feedback on classroom exercises was timely, though more interactive polls would improve engagement.",
+    "safety_flagged": false
+  },
+  {
+    "response_id": "RESP-012",
+    "theme": "Other Suggestions",
+    "sentiment": "Negative",
+    "anonymized_text": "Please ask instructors to slow down during derivations and avoid skipping intermediate steps.",
+    "safety_flagged": false
+  },
+  {
+    "response_id": "RESP-013",
+    "theme": "Curriculum and Syllabus",
+    "sentiment": "Positive",
+    "anonymized_text": "The Prompt Engineering syllabus is modern and industry-aligned with useful case studies.",
+    "safety_flagged": false
+  },
+  {
+    "response_id": "RESP-014",
+    "theme": "Curriculum and Syllabus",
+    "sentiment": "Negative",
+    "anonymized_text": "The curriculum still includes outdated topics from legacy systems instead of current cloud and AI workflows.",
+    "safety_flagged": false
+  },
+  {
+    "response_id": "RESP-015",
+    "theme": "Curriculum and Syllabus",
+    "sentiment": "Positive",
+    "anonymized_text": "Course content is good, but there is heavy overlap between Semester I theory and this syllabus.",
+    "safety_flagged": false
+  },
+  {
+    "response_id": "RESP-016",
+    "theme": "Curriculum and Syllabus",
+    "sentiment": "Positive",
+    "anonymized_text": "Adding more hands-on practical modules and real datasets in the syllabus would make learning stronger.",
+    "safety_flagged": false
+  },
+  {
+    "response_id": "RESP-017",
+    "theme": "Curriculum and Syllabus",
+    "sentiment": "Positive",
+    "anonymized_text": "The syllabus covers foundational concepts well. Elective choices in AI and cybersecurity are appreciated.",
+    "safety_flagged": false
+  },
+  {
+    "response_id": "RESP-018",
+    "theme": "Curriculum and Syllabus",
+    "sentiment": "Mixed",
+    "anonymized_text": "Too much theory in the curriculum and insufficient practical implementation hours.",
+    "safety_flagged": false
+  },
+  {
+    "response_id": "RESP-019",
+    "theme": "Curriculum and Syllabus",
+    "sentiment": "Neutral",
+    "anonymized_text": "Syllabus length is unrealistic for one semester; several important modules were left incomplete.",
+    "safety_flagged": false
+  },
+  {
+    "response_id": "RESP-020",
+    "theme": "Curriculum and Syllabus",
+    "sentiment": "Mixed",
+    "anonymized_text": "Practical case studies in the syllabus helped connect theory with real-world problem solving.",
+    "safety_flagged": false
+  },
+  {
+    "response_id": "RESP-021",
+    "theme": "Curriculum and Syllabus",
+    "sentiment": "Positive",
+    "anonymized_text": "Updated textbooks and clearer prerequisite mapping for the syllabus are needed. Reach me at [REDACTED_EMAIL].",
+    "safety_flagged": false
+  },
+  {
+    "response_id": "RESP-022",
+    "theme": "Curriculum and Syllabus",
+    "sentiment": "Positive",
+    "anonymized_text": "The curriculum structure is balanced overall, though more Python project modules would be useful.",
+    "safety_flagged": false
+  },
+  {
+    "response_id": "RESP-023",
+    "theme": "Infrastructure and Facilities",
+    "sentiment": "Negative",
+    "anonymized_text": "Campus Wi-Fi disconnects frequently in Block B, making online lab submissions very frustrating.",
+    "safety_flagged": false
+  },
+  {
+    "response_id": "RESP-024",
+    "theme": "Infrastructure and Facilities",
+    "sentiment": "Positive",
+    "anonymized_text": "The new AI computer lab workstations are clean, fast, and well-maintained.",
+    "safety_flagged": false
+  },
+  {
+    "response_id": "RESP-025",
+    "theme": "Infrastructure and Facilities",
+    "sentiment": "Negative",
+    "anonymized_text": "Several lab computers have outdated hardware and missing software licenses, causing delays during lab hours.",
+    "safety_flagged": false
+  },
+  {
+    "response_id": "RESP-026",
+    "theme": "Infrastructure and Facilities",
+    "sentiment": "Positive",
+    "anonymized_text": "Library quiet study zones and digital journal access are great for exam preparation.",
+    "safety_flagged": false
+  },
+  {
+    "response_id": "RESP-027",
+    "theme": "Infrastructure and Facilities",
+    "sentiment": "Negative",
+    "anonymized_text": "Classroom 304 has broken AC and poor seating capacity for 70 students, making afternoon sessions uncomfortable.",
+    "safety_flagged": false
+  },
+  {
+    "response_id": "RESP-028",
+    "theme": "Other Suggestions",
+    "sentiment": "Neutral",
+    "anonymized_text": "Projectors in two classrooms are dim and hard to read from the back rows.",
+    "safety_flagged": false
+  },
+  {
+    "response_id": "RESP-029",
+    "theme": "Infrastructure and Facilities",
+    "sentiment": "Negative",
+    "anonymized_text": "URGENT: Lab 2 has exposed wires near the back row and a short circuit happened twice this week. Very unsafe lab!",
+    "safety_flagged": true
+  },
+  {
+    "response_id": "RESP-030",
+    "theme": "Infrastructure and Facilities",
+    "sentiment": "Neutral",
+    "anonymized_text": "Canteen hygiene has improved, though drinking water coolers on the third floor need regular maintenance.",
+    "safety_flagged": false
+  },
+  {
+    "response_id": "RESP-031",
+    "theme": "Infrastructure and Facilities",
+    "sentiment": "Neutral",
+    "anonymized_text": "Hostel Wi-Fi speed drops sharply after 8 PM. Please upgrade bandwidth for students working on projects.",
+    "safety_flagged": false
+  },
+  {
+    "response_id": "RESP-032",
+    "theme": "Infrastructure and Facilities",
+    "sentiment": "Positive",
+    "anonymized_text": "Washrooms in the academic block are clean and campus greenery is pleasant.",
+    "safety_flagged": false
+  },
+  {
+    "response_id": "RESP-033",
+    "theme": "Examination and Evaluation",
+    "sentiment": "Negative",
+    "anonymized_text": "Internal assessment marks were delayed by almost four weeks, leaving no time to review before end-sem exams.",
+    "safety_flagged": false
+  },
+  {
+    "response_id": "RESP-034",
+    "theme": "Examination and Evaluation",
+    "sentiment": "Positive",
+    "anonymized_text": "The grading rubric for lab assignments was fair and transparent.",
+    "safety_flagged": false
+  },
+  {
+    "response_id": "RESP-035",
+    "theme": "Examination and Evaluation",
+    "sentiment": "Negative",
+    "anonymized_text": "End-sem question paper included topics that were barely covered, which felt unfair during evaluation.",
+    "safety_flagged": false
+  },
+  {
+    "response_id": "RESP-036",
+    "theme": "Examination and Evaluation",
+    "sentiment": "Negative",
+    "anonymized_text": "Evaluation criteria for group projects are confusing; individual contributions should be graded separately.",
+    "safety_flagged": false
+  },
+  {
+    "response_id": "RESP-037",
+    "theme": "Examination and Evaluation",
+    "sentiment": "Positive",
+    "anonymized_text": "Quiz schedule was smooth and online marks portal worked well without glitches.",
+    "safety_flagged": false
+  },
+  {
+    "response_id": "RESP-038",
+    "theme": "Examination and Evaluation",
+    "sentiment": "Negative",
+    "anonymized_text": "Revaluation process is slow and lacks clear feedback on where marks were deducted. Call [REDACTED_PHONE] if needed.",
+    "safety_flagged": false
+  },
+  {
+    "response_id": "RESP-039",
+    "theme": "Examination and Evaluation",
+    "sentiment": "Positive",
+    "anonymized_text": "Exam invigilation was well organized and seating arrangements were communicated on time.",
+    "safety_flagged": false
+  },
+  {
+    "response_id": "RESP-040",
+    "theme": "Examination and Evaluation",
+    "sentiment": "Neutral",
+    "anonymized_text": "Too many assignments were due in the same week as mid-sem exams, creating unnecessary stress.",
+    "safety_flagged": false
+  },
+  {
+    "response_id": "RESP-041",
+    "theme": "Examination and Evaluation",
+    "sentiment": "Positive",
+    "anonymized_text": "Answer script showing session was helpful, though grading consistency across sections needs improvement.",
+    "safety_flagged": false
+  },
+  {
+    "response_id": "RESP-042",
+    "theme": "Placement and Career Support",
+    "sentiment": "Positive",
+    "anonymized_text": "Placement cell conducted useful resume review workshops and mock interview sessions.",
+    "safety_flagged": false
+  },
+  {
+    "response_id": "RESP-043",
+    "theme": "Placement and Career Support",
+    "sentiment": "Neutral",
+    "anonymized_text": "We need more core software and AI companies for internships, not only sales or support roles.",
+    "safety_flagged": false
+  },
+  {
+    "response_id": "RESP-044",
+    "theme": "Placement and Career Support",
+    "sentiment": "Neutral",
+    "anonymized_text": "Aptitude and coding round preparation should start earlier in the second year rather than final year.",
+    "safety_flagged": false
+  },
+  {
+    "response_id": "RESP-045",
+    "theme": "Placement and Career Support",
+    "sentiment": "Neutral",
+    "anonymized_text": "The TPO team shared internship openings regularly, which helped several students get summer offers.",
+    "safety_flagged": false
+  },
+  {
+    "response_id": "RESP-046",
+    "theme": "Placement and Career Support",
+    "sentiment": "Negative",
+    "anonymized_text": "Career guidance for higher studies and research internships is currently weak and needs dedicated mentoring.",
+    "safety_flagged": false
+  },
+  {
+    "response_id": "RESP-047",
+    "theme": "Placement and Career Support",
+    "sentiment": "Positive",
+    "anonymized_text": "Alumni mock interview panels were very practical and gave clear feedback on DSA preparation.",
+    "safety_flagged": false
+  },
+  {
+    "response_id": "RESP-048",
+    "theme": "Placement and Career Support",
+    "sentiment": "Neutral",
+    "anonymized_text": "Recruiter communication is often last-minute, making it difficult to prepare company-specific portfolios.",
+    "safety_flagged": false
+  },
+  {
+    "response_id": "RESP-049",
+    "theme": "Placement and Career Support",
+    "sentiment": "Neutral",
+    "anonymized_text": "More industry hackathons and recruiter-led technical talks would strengthen placement readiness.",
+    "safety_flagged": false
+  },
+  {
+    "response_id": "RESP-050",
+    "theme": "Student Support Services",
+    "sentiment": "Neutral",
+    "anonymized_text": "The student helpdesk staff were polite and helped resolve my scholarship paperwork smoothly.",
+    "safety_flagged": false
+  },
+  {
+    "response_id": "RESP-051",
+    "theme": "Student Support Services",
+    "sentiment": "Negative",
+    "anonymized_text": "Administrative turnaround for bonafide certificates and fee receipts is very slow and requires repeated visits.",
+    "safety_flagged": false
+  },
+  {
+    "response_id": "RESP-052",
+    "theme": "Student Support Services",
+    "sentiment": "Neutral",
+    "anonymized_text": "I feel completely hopeless and have been having thoughts of self-harm due to severe academic pressure and isolation.",
+    "safety_flagged": true
+  },
+  {
+    "response_id": "RESP-053",
+    "theme": "Student Support Services",
+    "sentiment": "Negative",
+    "anonymized_text": "Senior students in Hostel 2 have been involved in ragging and verbal abuse against first-year students.",
+    "safety_flagged": true
+  },
+  {
+    "response_id": "RESP-054",
+    "theme": "Infrastructure and Facilities",
+    "sentiment": "Negative",
+    "anonymized_text": "Campus bus schedule in the evening is irregular, leaving day-scholars waiting after 6 PM.",
+    "safety_flagged": false
+  },
+  {
+    "response_id": "RESP-055",
+    "theme": "Curriculum and Syllabus",
+    "sentiment": "Positive",
+    "anonymized_text": "Academic advisor meetings were helpful for choosing semester electives.",
+    "safety_flagged": false
+  },
+  {
+    "response_id": "RESP-056",
+    "theme": "Other Suggestions",
+    "sentiment": "Neutral",
+    "anonymized_text": "Please organize an inter-college AI hackathon and more peer coding clubs on weekends.",
+    "safety_flagged": false
+  },
+  {
+    "response_id": "RESP-057",
+    "theme": "Other Suggestions",
+    "sentiment": "Neutral",
+    "anonymized_text": "No major complaints this semester. Overall experience was satisfactory.",
+    "safety_flagged": false
+  },
+  {
+    "response_id": "RESP-058",
+    "theme": "Other Suggestions",
+    "sentiment": "Neutral",
+    "anonymized_text": "A centralized calendar for all club events, guest talks, and deadlines would help students plan better.",
+    "safety_flagged": false
+  },
+  {
+    "response_id": "RESP-059",
+    "theme": "Other Suggestions",
+    "sentiment": "Neutral",
+    "anonymized_text": "Student-led open-source communities and weekend workshops should receive small university funding.",
+    "safety_flagged": false
+  },
+  {
+    "response_id": "RESP-060",
+    "theme": "Other Suggestions",
+    "sentiment": "Positive",
+    "anonymized_text": "Overall a good semester. Regards, [REDACTED_NAME] (ID [REDACTED_ID], IP [REDACTED_IP]).",
+    "safety_flagged": false
+  }
+]

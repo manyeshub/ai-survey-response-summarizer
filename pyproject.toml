@@ -1,0 +1,9 @@
+[project]
+name = "survey-response-summarizer"
+version = "1.0.0"
+description = "Case Study 164: AI-Powered Survey Response Summarizer with privacy protection, safety escalation, and human review gate."
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
